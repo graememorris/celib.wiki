@@ -8,7 +8,7 @@ and we all are good to go again
 ### welcome to outer space!  
 i'm inclined to think  
 well done neddie!  
-### welcome to the [cheese](and is there really some reason), louise...  
+### welcome to the cheese, louise...  
 ### [welcome](frome)  
 
 
