@@ -4,5 +4,5 @@ a nutty nodulon?
 a craputo crapiti?  
   
 something no one but a fool in sheep's clothing could ever love?!!  
-### [BASHIMBA!!](Home)  
+### [BASHIMBA!!](Home#welcome-to-the-cheese,-louise)  
 that's the only possible thing!!
